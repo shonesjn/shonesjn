@@ -1,0 +1,95 @@
+{
+  "username": "shonesjn",
+  "headerName": "SHONE",
+  "role": "CSE Student • AI/ML & Full-Stack Builder",
+  "location": "India",
+  "about": [
+    {
+      "message": "Building TrustRAG — Confidence-Aware Adaptive RAG",
+      "date": "2026-12"
+    },
+    {
+      "message": "Shipped FootFit, Case-Diary & Vision-Civic",
+      "date": "2026-11"
+    },
+    {
+      "message": "Built Edge ML Parking & Double-DQN ASET Scheduling",
+      "date": "2026-08"
+    },
+    {
+      "message": "Started CSE & AI/ML engineering journey",
+      "date": "2024-01"
+    }
+  ],
+  "stack": [
+    "Python",
+    "PyTorch",
+    "FastAPI",
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "Node.js",
+    "C",
+    "Go",
+    "Hugging Face",
+    "scikit-learn",
+    "NumPy",
+    "Docker",
+    "Git",
+    "GitHub",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "name": "TrustRAG",
+      "url": "https://github.com/shonesjn/TrustRAG",
+      "description": "Confidence-aware adaptive RAG that evaluates evidence sufficiency before answering.",
+      "language": "Python",
+      "tags": ["RAG", "FAISS", "NLP"]
+    },
+    {
+      "name": "FootFit",
+      "url": "https://github.com/shonesjn/FootFit",
+      "description": "Python-based smart footwear / fit analysis application.",
+      "language": "Python",
+      "tags": ["Python", "ML", "App"]
+    },
+    {
+      "name": "Vision-Civic",
+      "url": "https://github.com/shonesjn/Vision-Civic",
+      "description": "Civic issue reporting & vision-assisted web platform.",
+      "language": "JavaScript",
+      "tags": ["JavaScript", "Web", "Civic"]
+    },
+    {
+      "name": "Blockchain-Case-Diary",
+      "url": "https://github.com/shonesjn/Blockchain-Based-Criminal-Case-Diary-Management-System",
+      "description": "Tamper-proof blockchain-based criminal case diary management system.",
+      "language": "JavaScript",
+      "tags": ["Blockchain", "JS", "Security"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/shonesjn",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/shonesjn",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/shonesjn",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:shonesajanstjohns@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "accentColor": "red"
+}

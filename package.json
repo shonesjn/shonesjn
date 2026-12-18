@@ -1,0 +1,22 @@
+﻿{
+    "name":  "shonesjn",
+    "version":  "1.0.0",
+    "main":  "index.js",
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "description":  "",
+    "dependencies":  {
+                         "sharp":  "0.35.6",
+                         "simple-icons":  "16.41.0",
+                         "subset-font":  "2.10.0"
+                     },
+    "type":  "module",
+    "scripts":  {
+                    "preview":  "node profile/preview.mjs",
+                    "fetch":  "node profile/fetch.mjs",
+                    "render":  "node profile/render.mjs"
+                }
+}
