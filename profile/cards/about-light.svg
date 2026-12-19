@@ -39,33 +39,33 @@
   
     <rect x="0.5" y="0.5" width="1279" height="259" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
     <text x="36" y="42" font-size="13" font-weight="700" fill="#7A5E5A">$ git log --graph --oneline</text>
-    <line class="fade" x1="49" y1="84" x2="49" y2="220" stroke="#74C68E" stroke-width="2.5" stroke-linecap="round" style="animation-delay:0.15s"/>
+    <line class="fade" x1="49" y1="84" x2="49" y2="220" stroke="#F08A80" stroke-width="2.5" stroke-linecap="round" style="animation-delay:0.15s"/>
     
       <g class="fade" style="animation-delay:0.20s">
-        <rect x="42" y="83" width="14" height="14" rx="3.5" fill="#14532D"/>
-        <text x="74" y="94" font-size="14" fill="#16A34A">c1c4249</text>
-        <text x="150" y="94" font-size="15" fill="#1E0B0C">Building TrustRAG — Confidence-Aware Adaptive RAG<tspan fill="#14532D" font-weight="700">  (HEAD -&gt; main)</tspan></text>
+        <rect x="42" y="83" width="14" height="14" rx="3.5" fill="#9A0B10"/>
+        <text x="74" y="94" font-size="14" fill="#E1141A">c1c4249</text>
+        <text x="150" y="94" font-size="15" fill="#1E0B0C">Building TrustRAG — Confidence-Aware Adaptive RAG<tspan fill="#9A0B10" font-weight="700">  (HEAD -&gt; main)</tspan></text>
         <text x="1238" y="94" text-anchor="end" font-size="13" fill="#7A5E5A">2026-12</text>
       </g>
     
       <g class="fade" style="animation-delay:0.48s">
-        <rect x="42" y="125" width="14" height="14" rx="3.5" fill="#16A34A"/>
-        <text x="74" y="136" font-size="14" fill="#16A34A">8f13203</text>
-        <text x="150" y="136" font-size="15" fill="#1E0B0C">Shipped FootFit, Case-Diary &amp; Vision-Civic<tspan fill="#14532D" font-weight="700"></tspan></text>
+        <rect x="42" y="125" width="14" height="14" rx="3.5" fill="#E1141A"/>
+        <text x="74" y="136" font-size="14" fill="#E1141A">8f13203</text>
+        <text x="150" y="136" font-size="15" fill="#1E0B0C">Shipped FootFit, Case-Diary &amp; Vision-Civic<tspan fill="#9A0B10" font-weight="700"></tspan></text>
         <text x="1238" y="136" text-anchor="end" font-size="13" fill="#7A5E5A">2026-11</text>
       </g>
     
       <g class="fade" style="animation-delay:0.76s">
-        <rect x="42" y="167" width="14" height="14" rx="3.5" fill="#16A34A"/>
-        <text x="74" y="178" font-size="14" fill="#16A34A">2b0f91a</text>
-        <text x="150" y="178" font-size="15" fill="#1E0B0C">Built Edge ML Parking &amp; Double-DQN ASET Scheduling<tspan fill="#14532D" font-weight="700"></tspan></text>
+        <rect x="42" y="167" width="14" height="14" rx="3.5" fill="#E1141A"/>
+        <text x="74" y="178" font-size="14" fill="#E1141A">2b0f91a</text>
+        <text x="150" y="178" font-size="15" fill="#1E0B0C">Built Edge ML Parking &amp; Double-DQN ASET Scheduling<tspan fill="#9A0B10" font-weight="700"></tspan></text>
         <text x="1238" y="178" text-anchor="end" font-size="13" fill="#7A5E5A">2026-08</text>
       </g>
     
       <g class="fade" style="animation-delay:1.04s">
-        <rect x="42" y="209" width="14" height="14" rx="3.5" fill="#16A34A"/>
-        <text x="74" y="220" font-size="14" fill="#16A34A">e340e33</text>
-        <text x="150" y="220" font-size="15" fill="#1E0B0C">Started CSE &amp; AI/ML engineering journey<tspan fill="#14532D" font-weight="700"></tspan></text>
+        <rect x="42" y="209" width="14" height="14" rx="3.5" fill="#E1141A"/>
+        <text x="74" y="220" font-size="14" fill="#E1141A">e340e33</text>
+        <text x="150" y="220" font-size="15" fill="#1E0B0C">Started CSE &amp; AI/ML engineering journey<tspan fill="#9A0B10" font-weight="700"></tspan></text>
         <text x="1238" y="220" text-anchor="end" font-size="13" fill="#7A5E5A">2024-01</text>
       </g>
     
