@@ -1,7 +1,7 @@
 {
   "username": "shonesjn",
   "headerName": "SHONE",
-  "role": "CSE Student • AI/ML & Full-Stack Builder",
+  "role": "CSE Student • AI/ML Builder",
   "location": "India",
   "about": [
     {
@@ -91,5 +91,5 @@
       "icon": "gmail"
     }
   ],
-  "accentColor": "red"
+  "accentColor": "green"
 }
