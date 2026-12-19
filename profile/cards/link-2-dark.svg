@@ -40,7 +40,7 @@
     <rect x="0.5" y="0.5" width="294" height="75" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
     <g class="flip" style="animation-delay:0.35s">
       <g transform="translate(30, 26)">
-        <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5Z" fill="#FF5A5E"/>
+        <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5Z" fill="#86EFAC"/>
       </g>
       <text x="72" y="44" font-size="16" font-weight="700" fill="#FBF3EC">LinkedIn</text>
     </g>

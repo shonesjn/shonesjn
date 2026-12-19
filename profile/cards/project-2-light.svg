@@ -39,11 +39,11 @@
   
     <rect x="0.5" y="0.5" width="629" height="194" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
     <g class="fade" style="animation-delay:0.39s">
-      <rect class="sq" x="28" y="30" width="14" height="14" rx="3.5" fill="#9A0B10"/>
+      <rect class="sq" x="28" y="30" width="14" height="14" rx="3.5" fill="#14532D"/>
       <text x="52" y="42" font-size="18" font-weight="700" fill="#1E0B0C">Vision-Civic</text>
       <text x="28" y="82" font-size="13" fill="#7A5E5A">Civic issue reporting &amp; vision-assisted web platform.</text>
       <text x="28" y="104" font-size="13" fill="#7A5E5A"></text>
-      <circle cx="35" cy="155" r="6" fill="#E1141A"/>
+      <circle cx="35" cy="155" r="6" fill="#16A34A"/>
       <text x="50" y="159" font-size="13" font-weight="700" fill="#1E0B0C">JavaScript</text>
       
       <rect x="160" y="142" width="92" height="26" rx="6" fill="#F5EAE2" stroke="#EAD3CC" stroke-width="1"/>

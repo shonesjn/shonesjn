@@ -38,7 +38,7 @@
   </style>
   
     <rect x="0.5" y="0.5" width="1279" height="67" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
-    <rect class="sq" x="34" y="25" width="16" height="16" rx="4" fill="#FF5A5E"/>
+    <rect class="sq" x="34" y="25" width="16" height="16" rx="4" fill="#86EFAC"/>
     <text x="64" y="39" font-size="15" font-weight="700" fill="#FBF3EC">FEATURED PROJECTS</text>
   
 </svg>
