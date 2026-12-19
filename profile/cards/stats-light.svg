@@ -41,7 +41,7 @@
     <text x="32" y="36" font-size="13" font-weight="700" fill="#7A5E5A">STATS (LOG SCALE)</text>
     
       <rect class="sq" x="54" y="224" width="48" height="12" rx="3" fill="#F7C6BF" style="animation-delay:0.15s"/><rect class="sq" x="54" y="208" width="48" height="12" rx="3" fill="#F7C6BF" style="animation-delay:0.20s"/><rect class="sq" x="54" y="192" width="48" height="12" rx="3" fill="#F7C6BF" style="animation-delay:0.25s"/><rect class="sq" x="54" y="176" width="48" height="12" rx="3" fill="#F08A80" style="animation-delay:0.30s"/><rect class="sq" x="54" y="160" width="48" height="12" rx="3" fill="#F08A80" style="animation-delay:0.35s"/><rect class="sq" x="54" y="144" width="48" height="12" rx="3" fill="#E1141A" style="animation-delay:0.40s"/><rect class="sq" x="54" y="128" width="48" height="12" rx="3" fill="#E1141A" style="animation-delay:0.45s"/><rect class="sq" x="54" y="112" width="48" height="12" rx="3" fill="#E1141A" style="animation-delay:0.50s"/>
-      <text class="fade" x="78" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1E0B0C" style="animation-delay:0.35s">183</text>
+      <text class="fade" x="78" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1E0B0C" style="animation-delay:0.35s">184</text>
       <text x="78" y="264" text-anchor="middle" font-size="12" fill="#7A5E5A">COMMITS</text>
     
       <rect class="sq" x="170" y="224" width="48" height="12" rx="3" fill="#F7C6BF" style="animation-delay:0.29s"/><rect class="sq" x="170" y="208" width="48" height="12" rx="3" fill="#F7C6BF" style="animation-delay:0.34s"/>
